@@ -1,0 +1,32 @@
+p {
+    display: inline;
+}
+h1 {
+    text-align: center;
+}
+hr {
+    height: 5px;
+    width: 563px;
+    background: gray;
+}
+img {
+    height: 275px;
+    width: 275px;
+    display: inline-block;
+    padding: 5px
+}
+div {
+    margin-left: 8px;
+}
+nav {
+    text-align: center;
+}
+#About {
+    padding-left: 20px;
+}
+#Gallery {
+    padding-right: 20px;
+}
+a:checked {
+    color: purple;
+}
